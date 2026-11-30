@@ -1,0 +1,319 @@
+﻿method,rule,role_exp,skill,support,support_count,confidence,lift
+Apriori,{BA / PM / Product | Fresher} -> {ERP},BA / PM / Product | Fresher,ERP,0.008086253369272238,12,0.2448979591836735,4.911196911196911
+Apriori,{BA / PM / Product | Fresher} -> {Agile},BA / PM / Product | Fresher,Agile,0.006738544474393531,10,0.20408163265306123,1.8027210884353742
+Apriori,{BA / PM / Product | Intern} -> {Microsoft Office},BA / PM / Product | Intern,Microsoft Office,0.007412398921832884,11,0.5,6.081967213114754
+Apriori,{BA / PM / Product | Intern} -> {Excel},BA / PM / Product | Intern,Excel,0.004043126684636119,6,0.27272727272727276,3.929390997352163
+Apriori,{BA / PM / Product | Junior} -> {Agile},BA / PM / Product | Junior,Agile,0.026954177897574125,40,0.2702702702702703,2.3873873873873874
+Apriori,{BA / PM / Product | Senior} -> {Agile},BA / PM / Product | Senior,Agile,0.013477088948787063,20,0.33333333333333337,2.9444444444444446
+Apriori,{BA / PM / Product | Senior} -> {Project Management},BA / PM / Product | Senior,Project Management,0.00876010781671159,13,0.21666666666666667,6.183333333333334
+Apriori,{BA / PM / Product | Senior} -> {Cloud},BA / PM / Product | Senior,Cloud,0.008086253369272238,12,0.20000000000000004,1.9919463087248326
+Apriori,{Backend / Fullstack Dev | Fresher} -> {JavaScript},Backend / Fullstack Dev | Fresher,JavaScript,0.01078167115902965,16,0.380952380952381,3.9259259259259265
+Apriori,{Backend / Fullstack Dev | Fresher} -> {MySQL},Backend / Fullstack Dev | Fresher,MySQL,0.010107816711590296,15,0.3571428571428571,4.416666666666666
+Apriori,{Backend / Fullstack Dev | Fresher} -> {HTML},Backend / Fullstack Dev | Fresher,HTML,0.009433962264150943,14,0.3333333333333333,4.1568627450980395
+Apriori,{Backend / Fullstack Dev | Fresher} -> {Java},Backend / Fullstack Dev | Fresher,Java,0.009433962264150943,14,0.3333333333333333,2.8106060606060606
+Apriori,{Backend / Fullstack Dev | Fresher} -> {C#},Backend / Fullstack Dev | Fresher,C#,0.008086253369272238,12,0.2857142857142857,5.729729729729729
+Apriori,{Backend / Fullstack Dev | Fresher} -> {PostgreSQL},Backend / Fullstack Dev | Fresher,PostgreSQL,0.008086253369272238,12,0.2857142857142857,4.038095238095238
+Apriori,{Backend / Fullstack Dev | Fresher} -> {CSS},Backend / Fullstack Dev | Fresher,CSS,0.008086253369272238,12,0.2857142857142857,3.68695652173913
+Apriori,{Backend / Fullstack Dev | Fresher} -> {SQL},Backend / Fullstack Dev | Fresher,SQL,0.008086253369272238,12,0.2857142857142857,1.9360730593607307
+Apriori,{Backend / Fullstack Dev | Fresher} -> {REST API},Backend / Fullstack Dev | Fresher,REST API,0.007412398921832884,11,0.2619047619047619,2.776190476190476
+Apriori,{Backend / Fullstack Dev | Fresher} -> {Python},Backend / Fullstack Dev | Fresher,Python,0.006738544474393531,10,0.2380952380952381,1.869488536155203
+Apriori,{Backend / Fullstack Dev | Intern} -> {Python},Backend / Fullstack Dev | Intern,Python,0.008086253369272238,12,0.4285714285714286,3.3650793650793656
+Apriori,{Backend / Fullstack Dev | Intern} -> {Java},Backend / Fullstack Dev | Intern,Java,0.005390835579514825,8,0.28571428571428575,2.4090909090909096
+Apriori,{Backend / Fullstack Dev | Intern} -> {JavaScript},Backend / Fullstack Dev | Intern,JavaScript,0.0047169811320754715,7,0.25,2.576388888888889
+Apriori,{Backend / Fullstack Dev | Intern} -> {Git},Backend / Fullstack Dev | Intern,Git,0.0047169811320754715,7,0.25,2.4407894736842106
+Apriori,{Backend / Fullstack Dev | Intern} -> {PHP},Backend / Fullstack Dev | Intern,PHP,0.004043126684636119,6,0.2142857142857143,4.96875
+Apriori,{Backend / Fullstack Dev | Junior} -> {Java},Backend / Fullstack Dev | Junior,Java,0.03436657681940701,51,0.3834586466165414,3.233253588516747
+Apriori,{Backend / Fullstack Dev | Junior} -> {SQL},Backend / Fullstack Dev | Junior,SQL,0.03167115902964959,47,0.3533834586466165,2.394616678683009
+Apriori,{Backend / Fullstack Dev | Junior} -> {Git},Backend / Fullstack Dev | Junior,Git,0.03099730458221024,46,0.3458646616541354,3.3767313019390586
+Apriori,{Backend / Fullstack Dev | Junior} -> {REST API},Backend / Fullstack Dev | Junior,REST API,0.028975741239892182,43,0.3233082706766917,3.427067669172932
+Apriori,{Backend / Fullstack Dev | Junior} -> {Python},Backend / Fullstack Dev | Junior,Python,0.02628032345013477,39,0.29323308270676696,2.3024227234753556
+Apriori,{Backend / Fullstack Dev | Junior} -> {PostgreSQL},Backend / Fullstack Dev | Junior,PostgreSQL,0.02425876010781671,36,0.27067669172932335,3.825563909774437
+Apriori,{Backend / Fullstack Dev | Junior} -> {MySQL},Backend / Fullstack Dev | Junior,MySQL,0.02358490566037736,35,0.26315789473684215,3.2543859649122813
+Apriori,{Backend / Fullstack Dev | Junior} -> {Docker},Backend / Fullstack Dev | Junior,Docker,0.02358490566037736,35,0.26315789473684215,3.02733578131375
+Apriori,{Backend / Fullstack Dev | Junior} -> {Spring Boot},Backend / Fullstack Dev | Junior,Spring Boot,0.02223719676549865,33,0.2481203007518797,6.348457350272232
+Apriori,{Backend / Fullstack Dev | Junior} -> {JavaScript},Backend / Fullstack Dev | Junior,JavaScript,0.0215633423180593,32,0.24060150375939854,2.4795321637426904
+Apriori,{Backend / Fullstack Dev | Junior} -> {MongoDB},Backend / Fullstack Dev | Junior,MongoDB,0.02021563342318059,30,0.22556390977443608,4.5234708392603125
+Apriori,{Backend / Fullstack Dev | Junior} -> {Spring},Backend / Fullstack Dev | Junior,Spring,0.01954177897574124,29,0.2180451127819549,5.3045729076790336
+Apriori,{Backend / Fullstack Dev | Junior} -> {CSS},Backend / Fullstack Dev | Junior,CSS,0.018194070080862535,27,0.2030075187969925,2.619679633867277
+Apriori,{Backend / Fullstack Dev | Senior} -> {SQL},Backend / Fullstack Dev | Senior,SQL,0.012129380053908356,18,0.4615384615384615,3.1275026343519494
+Apriori,{Backend / Fullstack Dev | Senior} -> {MySQL},Backend / Fullstack Dev | Senior,MySQL,0.010107816711590296,15,0.3846153846153846,4.756410256410256
+Apriori,{Backend / Fullstack Dev | Senior} -> {Java},Backend / Fullstack Dev | Senior,Java,0.010107816711590296,15,0.3846153846153846,3.243006993006993
+Apriori,{Backend / Fullstack Dev | Senior} -> {Spring},Backend / Fullstack Dev | Senior,Spring,0.008086253369272238,12,0.3076923076923077,7.485498108448928
+Apriori,{Backend / Fullstack Dev | Senior} -> {Microservices},Backend / Fullstack Dev | Senior,Microservices,0.008086253369272238,12,0.3076923076923077,6.9184149184149195
+Apriori,{Backend / Fullstack Dev | Senior} -> {PostgreSQL},Backend / Fullstack Dev | Senior,PostgreSQL,0.008086253369272238,12,0.3076923076923077,4.348717948717949
+Apriori,{Backend / Fullstack Dev | Senior} -> {REST API},Backend / Fullstack Dev | Senior,REST API,0.008086253369272238,12,0.3076923076923077,3.2615384615384615
+Apriori,{Backend / Fullstack Dev | Senior} -> {AWS},Backend / Fullstack Dev | Senior,AWS,0.007412398921832884,11,0.28205128205128205,3.5471534115601915
+Apriori,{Backend / Fullstack Dev | Senior} -> {Docker},Backend / Fullstack Dev | Senior,Docker,0.007412398921832884,11,0.28205128205128205,3.244682965613198
+Apriori,{Backend / Fullstack Dev | Senior} -> {Git},Backend / Fullstack Dev | Senior,Git,0.007412398921832884,11,0.28205128205128205,2.7537112010796223
+Apriori,{Backend / Fullstack Dev | Senior} -> {MongoDB},Backend / Fullstack Dev | Senior,MongoDB,0.006738544474393531,10,0.25641025641025644,5.142065142065142
+Apriori,{Backend / Fullstack Dev | Senior} -> {Cloud},Backend / Fullstack Dev | Senior,Cloud,0.006738544474393531,10,0.25641025641025644,2.5537773188779904
+Apriori,{Backend / Fullstack Dev | Senior} -> {Oracle},Backend / Fullstack Dev | Senior,Oracle,0.006064690026954178,9,0.23076923076923075,3.8916083916083912
+Apriori,{Backend / Fullstack Dev | Senior} -> {Agile},Backend / Fullstack Dev | Senior,Agile,0.006064690026954178,9,0.23076923076923075,2.0384615384615383
+Apriori,{Backend / Fullstack Dev | Senior} -> {Redis},Backend / Fullstack Dev | Senior,Redis,0.005390835579514825,8,0.20512820512820515,5.8540433925049316
+Apriori,{Backend / Fullstack Dev | Senior} -> {NoSQL},Backend / Fullstack Dev | Senior,NoSQL,0.005390835579514825,8,0.20512820512820515,4.990332072299286
+Apriori,{Backend / Fullstack Dev | Senior} -> {CI/CD},Backend / Fullstack Dev | Senior,CI/CD,0.005390835579514825,8,0.20512820512820515,2.818613485280152
+Apriori,{Backend / Fullstack Dev | Senior} -> {JavaScript},Backend / Fullstack Dev | Senior,JavaScript,0.005390835579514825,8,0.20512820512820515,2.1139601139601143
+Apriori,{Data / AI | Fresher} -> {Python},Data / AI | Fresher,Python,0.005390835579514825,8,0.5333333333333334,4.187654320987655
+Apriori,{Data / AI | Fresher} -> {SQL},Data / AI | Fresher,SQL,0.004043126684636119,6,0.4000000000000001,2.7105022831050234
+Apriori,{Data / AI | Fresher} -> {Machine Learning},Data / AI | Fresher,Machine Learning,0.0033692722371967657,5,0.33333333333333337,16.48888888888889
+Apriori,{Data / AI | Intern} -> {Python},Data / AI | Intern,Python,0.004043126684636119,6,0.6,4.711111111111111
+Apriori,{Data / AI | Junior} -> {Python},Data / AI | Junior,Python,0.0215633423180593,32,0.6666666666666666,5.234567901234568
+Apriori,{Data / AI | Junior} -> {SQL},Data / AI | Junior,SQL,0.0215633423180593,32,0.6666666666666666,4.517503805175038
+Apriori,{Data / AI | Junior} -> {ETL},Data / AI | Junior,ETL,0.008086253369272238,12,0.25,15.458333333333332
+Apriori,{Data / AI | Junior} -> {Oracle},Data / AI | Junior,Oracle,0.008086253369272238,12,0.25,4.215909090909091
+Apriori,{Data / AI | Junior} -> {Spark},Data / AI | Junior,Spark,0.007412398921832884,11,0.22916666666666666,20.004901960784313
+Apriori,{Data / AI | Junior} -> {Machine Learning},Data / AI | Junior,Machine Learning,0.006738544474393531,10,0.20833333333333334,10.305555555555557
+Apriori,{Data / AI | Senior} -> {Python},Data / AI | Senior,Python,0.0047169811320754715,7,0.5384615384615384,4.227920227920228
+Apriori,{Data / AI | Senior} -> {SQL},Data / AI | Senior,SQL,0.004043126684636119,6,0.46153846153846156,3.12750263435195
+Apriori,{Data / AI | Senior} -> {AWS},Data / AI | Senior,AWS,0.0033692722371967657,5,0.38461538461538464,4.837027379400261
+Apriori,{Designer / Creative | Fresher} -> {Photoshop},Designer / Creative | Fresher,Photoshop,0.10579514824797843,157,0.8870056497175142,3.8265011168046255
+Apriori,{Designer / Creative | Fresher} -> {Illustrator},Designer / Creative | Fresher,Illustrator,0.08086253369272237,120,0.6779661016949152,3.6719039960410735
+Apriori,{Designer / Creative | Fresher} -> {After Effects},Designer / Creative | Fresher,After Effects,0.027628032345013476,41,0.23163841807909605,3.472236489185642
+Apriori,{Designer / Creative | Fresher} -> {InDesign},Designer / Creative | Fresher,InDesign,0.026954177897574125,40,0.22598870056497178,3.1939736346516012
+Apriori,{Designer / Creative | Fresher} -> {Premiere},Designer / Creative | Fresher,Premiere,0.02425876010781671,36,0.2033898305084746,3.820639347779447
+Apriori,{Designer / Creative | Fresher} -> {Figma},Designer / Creative | Fresher,Figma,0.02425876010781671,36,0.2033898305084746,2.6949152542372885
+Apriori,{Designer / Creative | Intern} -> {Photoshop},Designer / Creative | Intern,Photoshop,0.03571428571428571,53,0.803030303030303,3.4642353770260748
+Apriori,{Designer / Creative | Intern} -> {Illustrator},Designer / Creative | Intern,Illustrator,0.027628032345013476,41,0.6212121212121212,3.3645211236452113
+Apriori,{Designer / Creative | Intern} -> {InDesign},Designer / Creative | Intern,InDesign,0.010107816711590296,15,0.22727272727272727,3.212121212121212
+Apriori,{Designer / Creative | Junior} -> {Photoshop},Designer / Creative | Junior,Photoshop,0.08018867924528301,119,0.815068493150685,3.516167569289583
+Apriori,{Designer / Creative | Junior} -> {Illustrator},Designer / Creative | Junior,Illustrator,0.06940700808625337,103,0.7054794520547946,3.8209179082091795
+Apriori,{Designer / Creative | Junior} -> {InDesign},Designer / Creative | Junior,InDesign,0.03099730458221024,46,0.3150684931506849,4.45296803652968
+Apriori,{Designer / Creative | Junior} -> {After Effects},Designer / Creative | Junior,After Effects,0.03032345013477089,45,0.3082191780821918,4.620174346201744
+Apriori,{Designer / Creative | Junior} -> {Premiere},Designer / Creative | Junior,Premiere,0.020889487870619946,31,0.2123287671232877,3.988555574822265
+Apriori,{Designer / Creative | Senior} -> {Photoshop},Designer / Creative | Senior,Photoshop,0.006738544474393531,10,0.625,2.6962209302325584
+Apriori,{Designer / Creative | Senior} -> {Illustrator},Designer / Creative | Senior,Illustrator,0.005390835579514825,8,0.5,2.708029197080292
+Apriori,{DevOps / Infra / Security | Fresher} -> {Linux},DevOps / Infra / Security | Fresher,Linux,0.009433962264150943,14,0.29166666666666663,3.970948012232415
+Apriori,{DevOps / Infra / Security | Fresher} -> {Networking},DevOps / Infra / Security | Fresher,Networking,0.00876010781671159,13,0.2708333333333333,5.910539215686274
+Apriori,{DevOps / Infra / Security | Fresher} -> {Cloud},DevOps / Infra / Security | Fresher,Cloud,0.006738544474393531,10,0.20833333333333334,2.074944071588367
+Apriori,{DevOps / Infra / Security | Intern} -> {Networking},DevOps / Infra / Security | Intern,Networking,0.006064690026954178,9,0.34615384615384615,7.5542986425339365
+Apriori,{DevOps / Infra / Security | Intern} -> {Linux},DevOps / Infra / Security | Intern,Linux,0.005390835579514825,8,0.3076923076923077,4.189131968948483
+Apriori,{DevOps / Infra / Security | Intern} -> {Cloud},DevOps / Infra / Security | Intern,Cloud,0.004043126684636119,6,0.23076923076923078,2.298399586990191
+Apriori,{DevOps / Infra / Security | Junior} -> {Cloud},DevOps / Infra / Security | Junior,Cloud,0.025606469002695417,38,0.36538461538461536,3.6391326794011354
+Apriori,{DevOps / Infra / Security | Junior} -> {Linux},DevOps / Infra / Security | Junior,Linux,0.02425876010781671,36,0.34615384615384615,4.712773465067043
+Apriori,{DevOps / Infra / Security | Junior} -> {Kubernetes},DevOps / Infra / Security | Junior,Kubernetes,0.022911051212938006,34,0.3269230769230769,5.106882591093117
+Apriori,{DevOps / Infra / Security | Junior} -> {AWS},DevOps / Infra / Security | Junior,AWS,0.02021563342318059,30,0.28846153846153844,3.627770534550195
+Apriori,{DevOps / Infra / Security | Junior} -> {Docker},DevOps / Infra / Security | Junior,Docker,0.01954177897574124,29,0.27884615384615385,3.2078115682766843
+Apriori,{DevOps / Infra / Security | Junior} -> {CI/CD},DevOps / Infra / Security | Junior,CI/CD,0.01752021563342318,26,0.25,3.435185185185185
+Apriori,{DevOps / Infra / Security | Junior} -> {DevOps},DevOps / Infra / Security | Junior,DevOps,0.016846361185983826,25,0.24038461538461536,5.488165680473372
+Apriori,{DevOps / Infra / Security | Junior} -> {Python},DevOps / Infra / Security | Junior,Python,0.016172506738544475,24,0.23076923076923078,1.811965811965812
+Apriori,{DevOps / Infra / Security | Junior} -> {Jenkins},DevOps / Infra / Security | Junior,Jenkins,0.014150943396226415,21,0.20192307692307693,5.993076923076924
+Apriori,{DevOps / Infra / Security | Senior} -> {Security},DevOps / Infra / Security | Senior,Security,0.0047169811320754715,7,0.5,10.450704225352112
+Apriori,{Frontend Dev | Fresher} -> {Git},Frontend Dev | Fresher,Git,0.0047169811320754715,7,0.8749999999999999,8.542763157894736
+Apriori,{Frontend Dev | Fresher} -> {JavaScript},Frontend Dev | Fresher,JavaScript,0.004043126684636119,6,0.75,7.729166666666667
+Apriori,{Frontend Dev | Fresher} -> {React},Frontend Dev | Fresher,React,0.0033692722371967657,5,0.625,8.75
+Apriori,{Frontend Dev | Fresher} -> {CSS},Frontend Dev | Fresher,CSS,0.0033692722371967657,5,0.625,8.065217391304348
+Apriori,{Frontend Dev | Fresher} -> {HTML},Frontend Dev | Fresher,HTML,0.0033692722371967657,5,0.625,7.794117647058824
+Apriori,{Frontend Dev | Junior} -> {React},Frontend Dev | Junior,React,0.018194070080862535,27,0.6585365853658537,9.219512195121952
+Apriori,{Frontend Dev | Junior} -> {JavaScript},Frontend Dev | Junior,JavaScript,0.018194070080862535,27,0.6585365853658537,6.786585365853659
+Apriori,{Frontend Dev | Junior} -> {HTML},Frontend Dev | Junior,HTML,0.016172506738544475,24,0.5853658536585367,7.299856527977046
+Apriori,{Frontend Dev | Junior} -> {CSS},Frontend Dev | Junior,CSS,0.01549865229110512,23,0.5609756097560975,7.239024390243901
+Apriori,{Frontend Dev | Junior} -> {TypeScript},Frontend Dev | Junior,TypeScript,0.01078167115902965,16,0.3902439024390244,11.136960600375234
+Apriori,{Frontend Dev | Junior} -> {Git},Frontend Dev | Junior,Git,0.010107816711590296,15,0.36585365853658536,3.57188703465982
+Apriori,{Frontend Dev | Junior} -> {REST API},Frontend Dev | Junior,REST API,0.00876010781671159,13,0.3170731707317073,3.3609756097560974
+Apriori,{Frontend Dev | Junior} -> {AWS},Frontend Dev | Junior,AWS,0.006738544474393531,10,0.24390243902439027,3.0673832162050436
+Apriori,{Frontend Dev | Junior} -> {Vue.js},Frontend Dev | Junior,Vue.js,0.006064690026954178,9,0.21951219512195122,9.58106169296987
+Apriori,{Frontend Dev | Junior} -> {Node.js},Frontend Dev | Junior,Node.js,0.006064690026954178,9,0.21951219512195122,5.616484440706476
+Apriori,{Frontend Dev | Senior} -> {React},Frontend Dev | Senior,React,0.006064690026954178,9,0.8181818181818181,11.454545454545455
+Apriori,{Frontend Dev | Senior} -> {JavaScript},Frontend Dev | Senior,JavaScript,0.0047169811320754715,7,0.6363636363636364,6.558080808080808
+Apriori,{Frontend Dev | Senior} -> {CSS},Frontend Dev | Senior,CSS,0.004043126684636119,6,0.5454545454545455,7.038735177865613
+Apriori,{Frontend Dev | Senior} -> {HTML},Frontend Dev | Senior,HTML,0.004043126684636119,6,0.5454545454545455,6.8021390374331565
+Apriori,{Game Dev | Fresher} -> {Unity},Game Dev | Fresher,Unity,0.004043126684636119,6,0.6666666666666667,35.333333333333336
+Apriori,{Mobile Dev | Junior} -> {Android},Mobile Dev | Junior,Android,0.01078167115902965,16,0.6400000000000001,21.58545454545455
+Apriori,{Mobile Dev | Junior} -> {Flutter},Mobile Dev | Junior,Flutter,0.00876010781671159,13,0.52,26.60965517241379
+Apriori,{Mobile Dev | Junior} -> {REST API},Mobile Dev | Junior,REST API,0.007412398921832884,11,0.44000000000000006,4.664000000000001
+Apriori,{Mobile Dev | Junior} -> {Git},Mobile Dev | Junior,Git,0.006738544474393531,10,0.4000000000000001,3.905263157894738
+Apriori,{Mobile Dev | Junior} -> {Kotlin},Mobile Dev | Junior,Kotlin,0.006064690026954178,9,0.36000000000000004,21.369600000000005
+Apriori,{Mobile Dev | Junior} -> {Java},Mobile Dev | Junior,Java,0.005390835579514825,8,0.32000000000000006,2.6981818181818187
+Apriori,{Mobile Dev | Junior} -> {Dart},Mobile Dev | Junior,Dart,0.0047169811320754715,7,0.28,41.552
+Apriori,{Mobile Dev | Junior} -> {Swift},Mobile Dev | Junior,Swift,0.0047169811320754715,7,0.28,18.06608695652174
+Apriori,{Mobile Dev | Junior} -> {XCode},Mobile Dev | Junior,XCode,0.004043126684636119,6,0.24000000000000002,39.57333333333334
+Apriori,{Mobile Dev | Junior} -> {MVVM},Mobile Dev | Junior,MVVM,0.004043126684636119,6,0.24000000000000002,20.95058823529412
+Apriori,{Mobile Dev | Junior} -> {Firebase},Mobile Dev | Junior,Firebase,0.004043126684636119,6,0.24000000000000002,16.18909090909091
+Apriori,{Mobile Dev | Junior} -> {React Native},Mobile Dev | Junior,React Native,0.0033692722371967657,5,0.20000000000000004,16.48888888888889
+Apriori,{Mobile Dev | Junior} -> {OOP},Mobile Dev | Junior,OOP,0.0033692722371967657,5,0.20000000000000004,5.8196078431372555
+Apriori,{Mobile Dev | Junior} -> {React},Mobile Dev | Junior,React,0.0033692722371967657,5,0.20000000000000004,2.8000000000000007
+Apriori,{Mobile Dev | Senior} -> {Android},Mobile Dev | Senior,Android,0.0047169811320754715,7,0.7777777777777778,26.232323232323232
+Apriori,{Mobile Dev | Senior} -> {Kotlin},Mobile Dev | Senior,Kotlin,0.004043126684636119,6,0.6666666666666667,39.57333333333334
+Apriori,{Mobile Dev | Senior} -> {REST API},Mobile Dev | Senior,REST API,0.004043126684636119,6,0.6666666666666667,7.066666666666667
+Apriori,{Mobile Dev | Senior} -> {Swift},Mobile Dev | Senior,Swift,0.0033692722371967657,5,0.5555555555555556,35.84541062801932
+Apriori,{Mobile Dev | Senior} -> {UI/UX},Mobile Dev | Senior,UI/UX,0.0033692722371967657,5,0.5555555555555556,12.683760683760685
+Apriori,{Mobile Dev | Senior} -> {Git},Mobile Dev | Senior,Git,0.0033692722371967657,5,0.5555555555555556,5.423976608187135
+Apriori,{QA / Tester | Fresher} -> {Test Case},QA / Tester | Fresher,Test Case,0.0047169811320754715,7,0.4117647058823529,29.098039215686274
+Apriori,{QA / Tester | Fresher} -> {SQL},QA / Tester | Fresher,SQL,0.004043126684636119,6,0.35294117647058826,2.3916196615632557
+Apriori,{QA / Tester | Intern} -> {Software Testing},QA / Tester | Intern,Software Testing,0.0033692722371967657,5,0.625,30.916666666666668
+Apriori,{QA / Tester | Junior} -> {Software Testing},QA / Tester | Junior,Software Testing,0.010107816711590296,15,0.3191489361702128,15.787234042553193
+Apriori,{QA / Tester | Junior} -> {Agile},QA / Tester | Junior,Agile,0.010107816711590296,15,0.3191489361702128,2.8191489361702127
+Apriori,{QA / Tester | Junior} -> {Scrum},QA / Tester | Junior,Scrum,0.008086253369272238,12,0.25531914893617025,3.3530408585953686
+Apriori,{QA / Tester | Junior} -> {Test Automation},QA / Tester | Junior,Test Automation,0.007412398921832884,11,0.2340425531914894,17.365957446808512
+Apriori,{QA / Tester | Junior} -> {SQL},QA / Tester | Junior,SQL,0.007412398921832884,11,0.2340425531914894,1.585932186923152
+Apriori,{QA / Tester | Junior} -> {JMeter},QA / Tester | Junior,JMeter,0.006738544474393531,10,0.21276595744680854,22.553191489361705
+Apriori,{QA / Tester | Junior} -> {Test Case},QA / Tester | Junior,Test Case,0.006738544474393531,10,0.21276595744680854,15.035460992907803
+Apriori,{QA / Tester | Senior} -> {Agile},QA / Tester | Senior,Agile,0.0033692722371967657,5,0.5,4.416666666666667
+Apriori,{Sales / Marketing / Support | Fresher} -> {Microsoft Office},Sales / Marketing / Support | Fresher,Microsoft Office,0.007412398921832884,11,0.4583333333333333,5.575136612021858
+Apriori,{Sales / Marketing / Support | Fresher} -> {Excel},Sales / Marketing / Support | Fresher,Excel,0.006738544474393531,10,0.4166666666666667,6.003236245954692
+Apriori,{Sales / Marketing / Support | Fresher} -> {CRM},Sales / Marketing / Support | Fresher,CRM,0.006064690026954178,9,0.375,8.561538461538461
+Apriori,{Sales / Marketing / Support | Intern} -> {Microsoft Office},Sales / Marketing / Support | Intern,Microsoft Office,0.016172506738544475,24,0.7272727272727273,8.846497764530552
+Apriori,{Sales / Marketing / Support | Intern} -> {Excel},Sales / Marketing / Support | Intern,Excel,0.01078167115902965,16,0.4848484848484849,6.985583995292734
+Apriori,{Sales / Marketing / Support | Intern} -> {CRM},Sales / Marketing / Support | Intern,CRM,0.006064690026954178,9,0.2727272727272727,6.2265734265734265
+Apriori,{Sales / Marketing / Support | Junior} -> {Excel},Sales / Marketing / Support | Junior,Excel,0.006738544474393531,10,0.4347826086956522,6.2642465175179405
+Apriori,{Sales / Marketing / Support | Junior} -> {Microsoft Office},Sales / Marketing / Support | Junior,Microsoft Office,0.006064690026954178,9,0.391304347826087,4.7598004276550245
+Apriori,{Sales / Marketing / Support | Junior} -> {CRM},Sales / Marketing / Support | Junior,CRM,0.0033692722371967657,5,0.2173913043478261,4.963210702341137
+FP-Growth,{BA / PM / Product | Fresher} -> {ERP},BA / PM / Product | Fresher,ERP,0.008086253369272238,12,0.2448979591836735,4.911196911196911
+FP-Growth,{BA / PM / Product | Fresher} -> {Agile},BA / PM / Product | Fresher,Agile,0.006738544474393531,10,0.20408163265306123,1.8027210884353742
+FP-Growth,{BA / PM / Product | Intern} -> {Microsoft Office},BA / PM / Product | Intern,Microsoft Office,0.007412398921832884,11,0.5,6.081967213114754
+FP-Growth,{BA / PM / Product | Intern} -> {Excel},BA / PM / Product | Intern,Excel,0.004043126684636119,6,0.27272727272727276,3.929390997352163
+FP-Growth,{BA / PM / Product | Junior} -> {Agile},BA / PM / Product | Junior,Agile,0.026954177897574125,40,0.2702702702702703,2.3873873873873874
+FP-Growth,{BA / PM / Product | Senior} -> {Agile},BA / PM / Product | Senior,Agile,0.013477088948787063,20,0.33333333333333337,2.9444444444444446
+FP-Growth,{BA / PM / Product | Senior} -> {Project Management},BA / PM / Product | Senior,Project Management,0.00876010781671159,13,0.21666666666666667,6.183333333333334
+FP-Growth,{BA / PM / Product | Senior} -> {Cloud},BA / PM / Product | Senior,Cloud,0.008086253369272238,12,0.20000000000000004,1.9919463087248326
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {JavaScript},Backend / Fullstack Dev | Fresher,JavaScript,0.01078167115902965,16,0.380952380952381,3.9259259259259265
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {MySQL},Backend / Fullstack Dev | Fresher,MySQL,0.010107816711590296,15,0.3571428571428571,4.416666666666666
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {HTML},Backend / Fullstack Dev | Fresher,HTML,0.009433962264150943,14,0.3333333333333333,4.1568627450980395
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {Java},Backend / Fullstack Dev | Fresher,Java,0.009433962264150943,14,0.3333333333333333,2.8106060606060606
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {C#},Backend / Fullstack Dev | Fresher,C#,0.008086253369272238,12,0.2857142857142857,5.729729729729729
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {PostgreSQL},Backend / Fullstack Dev | Fresher,PostgreSQL,0.008086253369272238,12,0.2857142857142857,4.038095238095238
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {CSS},Backend / Fullstack Dev | Fresher,CSS,0.008086253369272238,12,0.2857142857142857,3.68695652173913
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {SQL},Backend / Fullstack Dev | Fresher,SQL,0.008086253369272238,12,0.2857142857142857,1.9360730593607307
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {REST API},Backend / Fullstack Dev | Fresher,REST API,0.007412398921832884,11,0.2619047619047619,2.776190476190476
+FP-Growth,{Backend / Fullstack Dev | Fresher} -> {Python},Backend / Fullstack Dev | Fresher,Python,0.006738544474393531,10,0.2380952380952381,1.869488536155203
+FP-Growth,{Backend / Fullstack Dev | Intern} -> {Python},Backend / Fullstack Dev | Intern,Python,0.008086253369272238,12,0.4285714285714286,3.3650793650793656
+FP-Growth,{Backend / Fullstack Dev | Intern} -> {Java},Backend / Fullstack Dev | Intern,Java,0.005390835579514825,8,0.28571428571428575,2.4090909090909096
+FP-Growth,{Backend / Fullstack Dev | Intern} -> {JavaScript},Backend / Fullstack Dev | Intern,JavaScript,0.0047169811320754715,7,0.25,2.576388888888889
+FP-Growth,{Backend / Fullstack Dev | Intern} -> {Git},Backend / Fullstack Dev | Intern,Git,0.0047169811320754715,7,0.25,2.4407894736842106
+FP-Growth,{Backend / Fullstack Dev | Intern} -> {PHP},Backend / Fullstack Dev | Intern,PHP,0.004043126684636119,6,0.2142857142857143,4.96875
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {Java},Backend / Fullstack Dev | Junior,Java,0.03436657681940701,51,0.3834586466165414,3.233253588516747
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {SQL},Backend / Fullstack Dev | Junior,SQL,0.03167115902964959,47,0.3533834586466165,2.394616678683009
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {Git},Backend / Fullstack Dev | Junior,Git,0.03099730458221024,46,0.3458646616541354,3.3767313019390586
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {REST API},Backend / Fullstack Dev | Junior,REST API,0.028975741239892182,43,0.3233082706766917,3.427067669172932
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {Python},Backend / Fullstack Dev | Junior,Python,0.02628032345013477,39,0.29323308270676696,2.3024227234753556
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {PostgreSQL},Backend / Fullstack Dev | Junior,PostgreSQL,0.02425876010781671,36,0.27067669172932335,3.825563909774437
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {MySQL},Backend / Fullstack Dev | Junior,MySQL,0.02358490566037736,35,0.26315789473684215,3.2543859649122813
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {Docker},Backend / Fullstack Dev | Junior,Docker,0.02358490566037736,35,0.26315789473684215,3.02733578131375
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {Spring Boot},Backend / Fullstack Dev | Junior,Spring Boot,0.02223719676549865,33,0.2481203007518797,6.348457350272232
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {JavaScript},Backend / Fullstack Dev | Junior,JavaScript,0.0215633423180593,32,0.24060150375939854,2.4795321637426904
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {MongoDB},Backend / Fullstack Dev | Junior,MongoDB,0.02021563342318059,30,0.22556390977443608,4.5234708392603125
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {Spring},Backend / Fullstack Dev | Junior,Spring,0.01954177897574124,29,0.2180451127819549,5.3045729076790336
+FP-Growth,{Backend / Fullstack Dev | Junior} -> {CSS},Backend / Fullstack Dev | Junior,CSS,0.018194070080862535,27,0.2030075187969925,2.619679633867277
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {SQL},Backend / Fullstack Dev | Senior,SQL,0.012129380053908356,18,0.4615384615384615,3.1275026343519494
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {MySQL},Backend / Fullstack Dev | Senior,MySQL,0.010107816711590296,15,0.3846153846153846,4.756410256410256
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Java},Backend / Fullstack Dev | Senior,Java,0.010107816711590296,15,0.3846153846153846,3.243006993006993
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Spring},Backend / Fullstack Dev | Senior,Spring,0.008086253369272238,12,0.3076923076923077,7.485498108448928
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Microservices},Backend / Fullstack Dev | Senior,Microservices,0.008086253369272238,12,0.3076923076923077,6.9184149184149195
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {PostgreSQL},Backend / Fullstack Dev | Senior,PostgreSQL,0.008086253369272238,12,0.3076923076923077,4.348717948717949
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {REST API},Backend / Fullstack Dev | Senior,REST API,0.008086253369272238,12,0.3076923076923077,3.2615384615384615
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {AWS},Backend / Fullstack Dev | Senior,AWS,0.007412398921832884,11,0.28205128205128205,3.5471534115601915
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Docker},Backend / Fullstack Dev | Senior,Docker,0.007412398921832884,11,0.28205128205128205,3.244682965613198
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Git},Backend / Fullstack Dev | Senior,Git,0.007412398921832884,11,0.28205128205128205,2.7537112010796223
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {MongoDB},Backend / Fullstack Dev | Senior,MongoDB,0.006738544474393531,10,0.25641025641025644,5.142065142065142
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Cloud},Backend / Fullstack Dev | Senior,Cloud,0.006738544474393531,10,0.25641025641025644,2.5537773188779904
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Oracle},Backend / Fullstack Dev | Senior,Oracle,0.006064690026954178,9,0.23076923076923075,3.8916083916083912
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Agile},Backend / Fullstack Dev | Senior,Agile,0.006064690026954178,9,0.23076923076923075,2.0384615384615383
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {Redis},Backend / Fullstack Dev | Senior,Redis,0.005390835579514825,8,0.20512820512820515,5.8540433925049316
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {NoSQL},Backend / Fullstack Dev | Senior,NoSQL,0.005390835579514825,8,0.20512820512820515,4.990332072299286
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {CI/CD},Backend / Fullstack Dev | Senior,CI/CD,0.005390835579514825,8,0.20512820512820515,2.818613485280152
+FP-Growth,{Backend / Fullstack Dev | Senior} -> {JavaScript},Backend / Fullstack Dev | Senior,JavaScript,0.005390835579514825,8,0.20512820512820515,2.1139601139601143
+FP-Growth,{Data / AI | Fresher} -> {Python},Data / AI | Fresher,Python,0.005390835579514825,8,0.5333333333333334,4.187654320987655
+FP-Growth,{Data / AI | Fresher} -> {SQL},Data / AI | Fresher,SQL,0.004043126684636119,6,0.4000000000000001,2.7105022831050234
+FP-Growth,{Data / AI | Fresher} -> {Machine Learning},Data / AI | Fresher,Machine Learning,0.0033692722371967657,5,0.33333333333333337,16.48888888888889
+FP-Growth,{Data / AI | Intern} -> {Python},Data / AI | Intern,Python,0.004043126684636119,6,0.6,4.711111111111111
+FP-Growth,{Data / AI | Junior} -> {Python},Data / AI | Junior,Python,0.0215633423180593,32,0.6666666666666666,5.234567901234568
+FP-Growth,{Data / AI | Junior} -> {SQL},Data / AI | Junior,SQL,0.0215633423180593,32,0.6666666666666666,4.517503805175038
+FP-Growth,{Data / AI | Junior} -> {ETL},Data / AI | Junior,ETL,0.008086253369272238,12,0.25,15.458333333333332
+FP-Growth,{Data / AI | Junior} -> {Oracle},Data / AI | Junior,Oracle,0.008086253369272238,12,0.25,4.215909090909091
+FP-Growth,{Data / AI | Junior} -> {Spark},Data / AI | Junior,Spark,0.007412398921832884,11,0.22916666666666666,20.004901960784313
+FP-Growth,{Data / AI | Junior} -> {Machine Learning},Data / AI | Junior,Machine Learning,0.006738544474393531,10,0.20833333333333334,10.305555555555557
+FP-Growth,{Data / AI | Senior} -> {Python},Data / AI | Senior,Python,0.0047169811320754715,7,0.5384615384615384,4.227920227920228
+FP-Growth,{Data / AI | Senior} -> {SQL},Data / AI | Senior,SQL,0.004043126684636119,6,0.46153846153846156,3.12750263435195
+FP-Growth,{Data / AI | Senior} -> {AWS},Data / AI | Senior,AWS,0.0033692722371967657,5,0.38461538461538464,4.837027379400261
+FP-Growth,{Designer / Creative | Fresher} -> {Photoshop},Designer / Creative | Fresher,Photoshop,0.10579514824797843,157,0.8870056497175142,3.8265011168046255
+FP-Growth,{Designer / Creative | Fresher} -> {Illustrator},Designer / Creative | Fresher,Illustrator,0.08086253369272237,120,0.6779661016949152,3.6719039960410735
+FP-Growth,{Designer / Creative | Fresher} -> {After Effects},Designer / Creative | Fresher,After Effects,0.027628032345013476,41,0.23163841807909605,3.472236489185642
+FP-Growth,{Designer / Creative | Fresher} -> {InDesign},Designer / Creative | Fresher,InDesign,0.026954177897574125,40,0.22598870056497178,3.1939736346516012
+FP-Growth,{Designer / Creative | Fresher} -> {Premiere},Designer / Creative | Fresher,Premiere,0.02425876010781671,36,0.2033898305084746,3.820639347779447
+FP-Growth,{Designer / Creative | Fresher} -> {Figma},Designer / Creative | Fresher,Figma,0.02425876010781671,36,0.2033898305084746,2.6949152542372885
+FP-Growth,{Designer / Creative | Intern} -> {Photoshop},Designer / Creative | Intern,Photoshop,0.03571428571428571,53,0.803030303030303,3.4642353770260748
+FP-Growth,{Designer / Creative | Intern} -> {Illustrator},Designer / Creative | Intern,Illustrator,0.027628032345013476,41,0.6212121212121212,3.3645211236452113
+FP-Growth,{Designer / Creative | Intern} -> {InDesign},Designer / Creative | Intern,InDesign,0.010107816711590296,15,0.22727272727272727,3.212121212121212
+FP-Growth,{Designer / Creative | Junior} -> {Photoshop},Designer / Creative | Junior,Photoshop,0.08018867924528301,119,0.815068493150685,3.516167569289583
+FP-Growth,{Designer / Creative | Junior} -> {Illustrator},Designer / Creative | Junior,Illustrator,0.06940700808625337,103,0.7054794520547946,3.8209179082091795
+FP-Growth,{Designer / Creative | Junior} -> {InDesign},Designer / Creative | Junior,InDesign,0.03099730458221024,46,0.3150684931506849,4.45296803652968
+FP-Growth,{Designer / Creative | Junior} -> {After Effects},Designer / Creative | Junior,After Effects,0.03032345013477089,45,0.3082191780821918,4.620174346201744
+FP-Growth,{Designer / Creative | Junior} -> {Premiere},Designer / Creative | Junior,Premiere,0.020889487870619946,31,0.2123287671232877,3.988555574822265
+FP-Growth,{Designer / Creative | Senior} -> {Photoshop},Designer / Creative | Senior,Photoshop,0.006738544474393531,10,0.625,2.6962209302325584
+FP-Growth,{Designer / Creative | Senior} -> {Illustrator},Designer / Creative | Senior,Illustrator,0.005390835579514825,8,0.5,2.708029197080292
+FP-Growth,{DevOps / Infra / Security | Fresher} -> {Linux},DevOps / Infra / Security | Fresher,Linux,0.009433962264150943,14,0.29166666666666663,3.970948012232415
+FP-Growth,{DevOps / Infra / Security | Fresher} -> {Networking},DevOps / Infra / Security | Fresher,Networking,0.00876010781671159,13,0.2708333333333333,5.910539215686274
+FP-Growth,{DevOps / Infra / Security | Fresher} -> {Cloud},DevOps / Infra / Security | Fresher,Cloud,0.006738544474393531,10,0.20833333333333334,2.074944071588367
+FP-Growth,{DevOps / Infra / Security | Intern} -> {Networking},DevOps / Infra / Security | Intern,Networking,0.006064690026954178,9,0.34615384615384615,7.5542986425339365
+FP-Growth,{DevOps / Infra / Security | Intern} -> {Linux},DevOps / Infra / Security | Intern,Linux,0.005390835579514825,8,0.3076923076923077,4.189131968948483
+FP-Growth,{DevOps / Infra / Security | Intern} -> {Cloud},DevOps / Infra / Security | Intern,Cloud,0.004043126684636119,6,0.23076923076923078,2.298399586990191
+FP-Growth,{DevOps / Infra / Security | Junior} -> {Cloud},DevOps / Infra / Security | Junior,Cloud,0.025606469002695417,38,0.36538461538461536,3.6391326794011354
+FP-Growth,{DevOps / Infra / Security | Junior} -> {Linux},DevOps / Infra / Security | Junior,Linux,0.02425876010781671,36,0.34615384615384615,4.712773465067043
+FP-Growth,{DevOps / Infra / Security | Junior} -> {Kubernetes},DevOps / Infra / Security | Junior,Kubernetes,0.022911051212938006,34,0.3269230769230769,5.106882591093117
+FP-Growth,{DevOps / Infra / Security | Junior} -> {AWS},DevOps / Infra / Security | Junior,AWS,0.02021563342318059,30,0.28846153846153844,3.627770534550195
+FP-Growth,{DevOps / Infra / Security | Junior} -> {Docker},DevOps / Infra / Security | Junior,Docker,0.01954177897574124,29,0.27884615384615385,3.2078115682766843
+FP-Growth,{DevOps / Infra / Security | Junior} -> {CI/CD},DevOps / Infra / Security | Junior,CI/CD,0.01752021563342318,26,0.25,3.435185185185185
+FP-Growth,{DevOps / Infra / Security | Junior} -> {DevOps},DevOps / Infra / Security | Junior,DevOps,0.016846361185983826,25,0.24038461538461536,5.488165680473372
+FP-Growth,{DevOps / Infra / Security | Junior} -> {Python},DevOps / Infra / Security | Junior,Python,0.016172506738544475,24,0.23076923076923078,1.811965811965812
+FP-Growth,{DevOps / Infra / Security | Junior} -> {Jenkins},DevOps / Infra / Security | Junior,Jenkins,0.014150943396226415,21,0.20192307692307693,5.993076923076924
+FP-Growth,{DevOps / Infra / Security | Senior} -> {Security},DevOps / Infra / Security | Senior,Security,0.0047169811320754715,7,0.5,10.450704225352112
+FP-Growth,{Frontend Dev | Fresher} -> {Git},Frontend Dev | Fresher,Git,0.0047169811320754715,7,0.8749999999999999,8.542763157894736
+FP-Growth,{Frontend Dev | Fresher} -> {JavaScript},Frontend Dev | Fresher,JavaScript,0.004043126684636119,6,0.75,7.729166666666667
+FP-Growth,{Frontend Dev | Fresher} -> {React},Frontend Dev | Fresher,React,0.0033692722371967657,5,0.625,8.75
+FP-Growth,{Frontend Dev | Fresher} -> {CSS},Frontend Dev | Fresher,CSS,0.0033692722371967657,5,0.625,8.065217391304348
+FP-Growth,{Frontend Dev | Fresher} -> {HTML},Frontend Dev | Fresher,HTML,0.0033692722371967657,5,0.625,7.794117647058824
+FP-Growth,{Frontend Dev | Junior} -> {React},Frontend Dev | Junior,React,0.018194070080862535,27,0.6585365853658537,9.219512195121952
+FP-Growth,{Frontend Dev | Junior} -> {JavaScript},Frontend Dev | Junior,JavaScript,0.018194070080862535,27,0.6585365853658537,6.786585365853659
+FP-Growth,{Frontend Dev | Junior} -> {HTML},Frontend Dev | Junior,HTML,0.016172506738544475,24,0.5853658536585367,7.299856527977046
+FP-Growth,{Frontend Dev | Junior} -> {CSS},Frontend Dev | Junior,CSS,0.01549865229110512,23,0.5609756097560975,7.239024390243901
+FP-Growth,{Frontend Dev | Junior} -> {TypeScript},Frontend Dev | Junior,TypeScript,0.01078167115902965,16,0.3902439024390244,11.136960600375234
+FP-Growth,{Frontend Dev | Junior} -> {Git},Frontend Dev | Junior,Git,0.010107816711590296,15,0.36585365853658536,3.57188703465982
+FP-Growth,{Frontend Dev | Junior} -> {REST API},Frontend Dev | Junior,REST API,0.00876010781671159,13,0.3170731707317073,3.3609756097560974
+FP-Growth,{Frontend Dev | Junior} -> {AWS},Frontend Dev | Junior,AWS,0.006738544474393531,10,0.24390243902439027,3.0673832162050436
+FP-Growth,{Frontend Dev | Junior} -> {Vue.js},Frontend Dev | Junior,Vue.js,0.006064690026954178,9,0.21951219512195122,9.58106169296987
+FP-Growth,{Frontend Dev | Junior} -> {Node.js},Frontend Dev | Junior,Node.js,0.006064690026954178,9,0.21951219512195122,5.616484440706476
+FP-Growth,{Frontend Dev | Senior} -> {React},Frontend Dev | Senior,React,0.006064690026954178,9,0.8181818181818181,11.454545454545455
+FP-Growth,{Frontend Dev | Senior} -> {JavaScript},Frontend Dev | Senior,JavaScript,0.0047169811320754715,7,0.6363636363636364,6.558080808080808
+FP-Growth,{Frontend Dev | Senior} -> {CSS},Frontend Dev | Senior,CSS,0.004043126684636119,6,0.5454545454545455,7.038735177865613
+FP-Growth,{Frontend Dev | Senior} -> {HTML},Frontend Dev | Senior,HTML,0.004043126684636119,6,0.5454545454545455,6.8021390374331565
+FP-Growth,{Game Dev | Fresher} -> {Unity},Game Dev | Fresher,Unity,0.004043126684636119,6,0.6666666666666667,35.333333333333336
+FP-Growth,{Mobile Dev | Junior} -> {Android},Mobile Dev | Junior,Android,0.01078167115902965,16,0.6400000000000001,21.58545454545455
+FP-Growth,{Mobile Dev | Junior} -> {Flutter},Mobile Dev | Junior,Flutter,0.00876010781671159,13,0.52,26.60965517241379
+FP-Growth,{Mobile Dev | Junior} -> {REST API},Mobile Dev | Junior,REST API,0.007412398921832884,11,0.44000000000000006,4.664000000000001
+FP-Growth,{Mobile Dev | Junior} -> {Git},Mobile Dev | Junior,Git,0.006738544474393531,10,0.4000000000000001,3.905263157894738
+FP-Growth,{Mobile Dev | Junior} -> {Kotlin},Mobile Dev | Junior,Kotlin,0.006064690026954178,9,0.36000000000000004,21.369600000000005
+FP-Growth,{Mobile Dev | Junior} -> {Java},Mobile Dev | Junior,Java,0.005390835579514825,8,0.32000000000000006,2.6981818181818187
+FP-Growth,{Mobile Dev | Junior} -> {Dart},Mobile Dev | Junior,Dart,0.0047169811320754715,7,0.28,41.552
+FP-Growth,{Mobile Dev | Junior} -> {Swift},Mobile Dev | Junior,Swift,0.0047169811320754715,7,0.28,18.06608695652174
+FP-Growth,{Mobile Dev | Junior} -> {XCode},Mobile Dev | Junior,XCode,0.004043126684636119,6,0.24000000000000002,39.57333333333334
+FP-Growth,{Mobile Dev | Junior} -> {MVVM},Mobile Dev | Junior,MVVM,0.004043126684636119,6,0.24000000000000002,20.95058823529412
+FP-Growth,{Mobile Dev | Junior} -> {Firebase},Mobile Dev | Junior,Firebase,0.004043126684636119,6,0.24000000000000002,16.18909090909091
+FP-Growth,{Mobile Dev | Junior} -> {React Native},Mobile Dev | Junior,React Native,0.0033692722371967657,5,0.20000000000000004,16.48888888888889
+FP-Growth,{Mobile Dev | Junior} -> {OOP},Mobile Dev | Junior,OOP,0.0033692722371967657,5,0.20000000000000004,5.8196078431372555
+FP-Growth,{Mobile Dev | Junior} -> {React},Mobile Dev | Junior,React,0.0033692722371967657,5,0.20000000000000004,2.8000000000000007
+FP-Growth,{Mobile Dev | Senior} -> {Android},Mobile Dev | Senior,Android,0.0047169811320754715,7,0.7777777777777778,26.232323232323232
+FP-Growth,{Mobile Dev | Senior} -> {Kotlin},Mobile Dev | Senior,Kotlin,0.004043126684636119,6,0.6666666666666667,39.57333333333334
+FP-Growth,{Mobile Dev | Senior} -> {REST API},Mobile Dev | Senior,REST API,0.004043126684636119,6,0.6666666666666667,7.066666666666667
+FP-Growth,{Mobile Dev | Senior} -> {Swift},Mobile Dev | Senior,Swift,0.0033692722371967657,5,0.5555555555555556,35.84541062801932
+FP-Growth,{Mobile Dev | Senior} -> {UI/UX},Mobile Dev | Senior,UI/UX,0.0033692722371967657,5,0.5555555555555556,12.683760683760685
+FP-Growth,{Mobile Dev | Senior} -> {Git},Mobile Dev | Senior,Git,0.0033692722371967657,5,0.5555555555555556,5.423976608187135
+FP-Growth,{QA / Tester | Fresher} -> {Test Case},QA / Tester | Fresher,Test Case,0.0047169811320754715,7,0.4117647058823529,29.098039215686274
+FP-Growth,{QA / Tester | Fresher} -> {SQL},QA / Tester | Fresher,SQL,0.004043126684636119,6,0.35294117647058826,2.3916196615632557
+FP-Growth,{QA / Tester | Intern} -> {Software Testing},QA / Tester | Intern,Software Testing,0.0033692722371967657,5,0.625,30.916666666666668
+FP-Growth,{QA / Tester | Junior} -> {Software Testing},QA / Tester | Junior,Software Testing,0.010107816711590296,15,0.3191489361702128,15.787234042553193
+FP-Growth,{QA / Tester | Junior} -> {Agile},QA / Tester | Junior,Agile,0.010107816711590296,15,0.3191489361702128,2.8191489361702127
+FP-Growth,{QA / Tester | Junior} -> {Scrum},QA / Tester | Junior,Scrum,0.008086253369272238,12,0.25531914893617025,3.3530408585953686
+FP-Growth,{QA / Tester | Junior} -> {Test Automation},QA / Tester | Junior,Test Automation,0.007412398921832884,11,0.2340425531914894,17.365957446808512
+FP-Growth,{QA / Tester | Junior} -> {SQL},QA / Tester | Junior,SQL,0.007412398921832884,11,0.2340425531914894,1.585932186923152
+FP-Growth,{QA / Tester | Junior} -> {JMeter},QA / Tester | Junior,JMeter,0.006738544474393531,10,0.21276595744680854,22.553191489361705
+FP-Growth,{QA / Tester | Junior} -> {Test Case},QA / Tester | Junior,Test Case,0.006738544474393531,10,0.21276595744680854,15.035460992907803
+FP-Growth,{QA / Tester | Senior} -> {Agile},QA / Tester | Senior,Agile,0.0033692722371967657,5,0.5,4.416666666666667
+FP-Growth,{Sales / Marketing / Support | Fresher} -> {Microsoft Office},Sales / Marketing / Support | Fresher,Microsoft Office,0.007412398921832884,11,0.4583333333333333,5.575136612021858
+FP-Growth,{Sales / Marketing / Support | Fresher} -> {Excel},Sales / Marketing / Support | Fresher,Excel,0.006738544474393531,10,0.4166666666666667,6.003236245954692
+FP-Growth,{Sales / Marketing / Support | Fresher} -> {CRM},Sales / Marketing / Support | Fresher,CRM,0.006064690026954178,9,0.375,8.561538461538461
+FP-Growth,{Sales / Marketing / Support | Intern} -> {Microsoft Office},Sales / Marketing / Support | Intern,Microsoft Office,0.016172506738544475,24,0.7272727272727273,8.846497764530552
+FP-Growth,{Sales / Marketing / Support | Intern} -> {Excel},Sales / Marketing / Support | Intern,Excel,0.01078167115902965,16,0.4848484848484849,6.985583995292734
+FP-Growth,{Sales / Marketing / Support | Intern} -> {CRM},Sales / Marketing / Support | Intern,CRM,0.006064690026954178,9,0.2727272727272727,6.2265734265734265
+FP-Growth,{Sales / Marketing / Support | Junior} -> {Excel},Sales / Marketing / Support | Junior,Excel,0.006738544474393531,10,0.4347826086956522,6.2642465175179405
+FP-Growth,{Sales / Marketing / Support | Junior} -> {Microsoft Office},Sales / Marketing / Support | Junior,Microsoft Office,0.006064690026954178,9,0.391304347826087,4.7598004276550245
+FP-Growth,{Sales / Marketing / Support | Junior} -> {CRM},Sales / Marketing / Support | Junior,CRM,0.0033692722371967657,5,0.2173913043478261,4.963210702341137
